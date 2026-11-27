@@ -2,7 +2,7 @@ name = input("Enter employee name: ")
 wage = float(input("Enter daily wage: "))
 days = int(input("Enter working days: "))
 
-total_wages = wage * days
+total_wages = (wage * days) + 200
 
 print("Employee Name:", name)
 print("Daily Wage:", wage)
